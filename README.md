@@ -19,7 +19,7 @@ Products are stored in an **in-memory database**, making this ideal for demos, p
   - Search products by name or category  
   - Retrieve product details by ID  
 -   Simple in-memory storage  
-- ⚡ Runs over HTTP using Uvicorn  
+-   Runs over HTTP using Uvicorn  
 
 ##   Installation
 
@@ -66,9 +66,10 @@ Input Model (AddProductInput)
 ### 2. search_product
 
 Searches for products by name or category.
-```json
 
 Input Model (SearchInput)
+```json
+
 {
   "query": "laptop"
 }
